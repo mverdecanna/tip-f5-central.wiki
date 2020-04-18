@@ -1,5 +1,5 @@
-
-# Fútbol 5 - F5                  ![LOGO](https://github.com/mverdecanna/tip-f5-central/blob/master/images/f5_logo.png)
+![f5](https://github.com/mverdecanna/tip-f5-central/blob/master/images/f5_logo.png)
+# Fútbol 5 - F5                  
 
 
 ## Descripción general del proyecto
