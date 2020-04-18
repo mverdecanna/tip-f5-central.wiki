@@ -7,6 +7,6 @@ Es una aplicación, está pensada para grupos de personas que se juntan a jugar 
 En principio está pensada para un grupo de N (posibles) jugadores que organizan semanalmente un partido de fútbol 5.
 
 
-### Motivación
+## Motivación
 
 Ayudar a organizar de manera centralizada y amigable los jugadores que se anotan al partido.  Para poder llevar un control de las "confirmaciones de asistencia", o llegado el caso suspender el partido.
