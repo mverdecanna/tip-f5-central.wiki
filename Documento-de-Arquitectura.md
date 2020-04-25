@@ -8,6 +8,7 @@ Se utiliza el stack tecnológico **_MERN_**
 ## Backend
 
 El backend está construido en NodeJS, utilizando Express para la parte de server,ya que proporciona un conjunto sólido de características para las aplicaciones web, facilitando la creación de una API sólida, rápida y sencilla.
+Se va a agregar PassportJS como Middleware de autenticación.
 Para la persistencia se utiliza MongoDB, con la libreria Mongoose como ODM.
 
 
