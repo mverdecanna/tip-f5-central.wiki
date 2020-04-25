@@ -15,7 +15,7 @@ Para la persistencia se utiliza MongoDB, con la libreria Mongoose como ODM.
 
 ## Frontend
 
-El frontend está construido en React, una librería de JavaScript. Se utiliza la librería de CSS Material-UI para los componentes, lo cual proporcionar un look & feel más moderno.
+El frontend está construido en React, una librería de JavaScript. Se utiliza la librería de CSS Material-UI para los componentes, lo cual proporciona un look & feel más moderno y vistoso.
 
 
 
