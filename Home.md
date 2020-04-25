@@ -19,3 +19,4 @@ Ayudar a organizar de manera centralizada y amigable los jugadores que se anotan
 
 
 ### Documento de Arquitectura
+[Ver Documento de Arquitectura](https://github.com/mverdecanna/tip-f5-central/wiki/Documento-de-Arquitectura)
