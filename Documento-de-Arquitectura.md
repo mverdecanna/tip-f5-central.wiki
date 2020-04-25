@@ -8,12 +8,15 @@ El backend está construido en NodeJS, utilizando Express para la parte de serve
 Para la persistencia se utiliza MongoDB, con la libreria Mongoose como ODM.
 
 
+
 ## Frontend
 
 El frontend está construido en React, una librería de JavaScript. Se utiliza la librería de CSS Material-UI para los componentes, lo cual proporcionar un look & feel más moderno.
 
 
 
+
 ## Diagrama de Arquitectura
 
 
+![diagrama](https://github.com/mverdecanna/tip-f5-central/blob/master/documents/F5%20Diagram.jpg)
