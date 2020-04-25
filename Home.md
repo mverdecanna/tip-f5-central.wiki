@@ -10,3 +10,9 @@ En principio está pensada para un grupo de N (posibles) jugadores que organizan
 ## Motivación
 
 Ayudar a organizar de manera centralizada y amigable los jugadores que se anotan al partido.  Para poder llevar un control de las "confirmaciones de asistencia", o llegado el caso suspender el partido.
+
+## Documentación
+
+### Documento de Visión
+![f5](https://github.com/mverdecanna/tip-f5-central/)
+
