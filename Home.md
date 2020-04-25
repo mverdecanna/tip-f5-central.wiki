@@ -1,17 +1,17 @@
-![f5](https://github.com/mverdecanna/tip-f5-central/blob/master/images/f5_logo.png)
-# Fútbol 5 - F5                  
+  ![f5](https://github.com/mverdecanna/tip-f5-central/blob/master/images/logo_redondo.png)
+#   **Fútbol 5 - F5**                  
 
 
-## Descripción general del proyecto
+## _Descripción general del proyecto_
 Es una aplicación, está pensada para grupos de personas que se juntan a jugar al fútbol habitualmente.
 En principio está pensada para un grupo de N (posibles) jugadores que organizan semanalmente un partido de fútbol 5.
 
 
-## Motivación
+## _Motivación_
 
 Ayudar a organizar de manera centralizada y amigable los jugadores que se anotan al partido.  Para poder llevar un control de las "confirmaciones de asistencia", o llegado el caso suspender el partido.
 
-## Documentación
+## _Documentación_
 
 
 ### Documento de Visión
