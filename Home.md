@@ -14,9 +14,6 @@ Ayudar a organizar de manera centralizada y amigable los jugadores que se anotan
 ## _Documentación_
 
 
-### Documento de Visión
-[Ver Documento de Visión](https://github.com/mverdecanna/tip-f5-central/wiki/Documento-de-Visi%C3%B3n)
-
 
 ### Documento de Arquitectura
 [Ver Documento de Arquitectura](https://github.com/mverdecanna/tip-f5-central/wiki/Documento-de-Arquitectura)
