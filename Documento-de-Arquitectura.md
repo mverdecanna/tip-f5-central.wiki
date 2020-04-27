@@ -23,4 +23,4 @@ El frontend está construido en React, una librería de JavaScript. Se utiliza l
 ## Diagrama de Arquitectura  (será actualizado)
 
 
-![diagrama](https://github.com/mverdecanna/tip-f5-central/blob/master/documents/F5%20Diagram.jpg)
+![diagrama](https://github.com/mverdecanna/tip-f5-central/blob/master/documents/F5%20Diagrama%20de%20arquitectura.jpg)
