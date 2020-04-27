@@ -42,4 +42,4 @@ Aquí se utilizó pasaje de funciones por parámetro para lograr la renderizaci�
     
     
 &nbsp;
-![diagrama](https://github.com/mverdecanna/tip-f5-central/blob/master/documents/F5%20Diagrama%20de%20arquitectura.jpg)
+![diagrama](https://github.com/mverdecanna/tip-f5-central/blob/master/documents/F5%20Diagrama%20de%20arquitectura%20PoC.jpg)
