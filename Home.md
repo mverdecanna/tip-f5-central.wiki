@@ -3,8 +3,8 @@
 
 
 ## _Descripción general del proyecto_
-Es una aplicación, está pensada para grupos de personas que se juntan a jugar al fútbol habitualmente.
-En principio está pensada para un grupo de N (posibles) jugadores que organizan semanalmente un partido de fútbol 5.
+Es una aplicación web, está pensada para grupos de personas que se juntan a jugar al fútbol habitualmente.
+En principio está armada para un grupo de N (posibles) jugadores que organizan semanalmente un partido de fútbol 5.
 
 
 ## _Motivación_
