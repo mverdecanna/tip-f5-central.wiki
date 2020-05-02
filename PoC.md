@@ -5,6 +5,23 @@
 
 ![Diagrama_Casos_de_Uso](https://github.com/mverdecanna/tip-f5-central/blob/master/documents/Diagrama%20de%20Casos%20de%20Uso%20PoC.jpg)
     
+## Casos de Uso
+
+* ### Pantalla Principal:
+El usuario ingresa a la pantalla principal (sin Login), y visualiza una lista de jugadores disponibles.
+
+
+* ### "Anotarse" a la lista:
+El usuario puede "Anotar" jugadores de la lista de "disponibles" hasta llegar a 10.
+
+
+* ### "Bajarse" de la lista
+El usuario puede "Bajar" jugadores de la lista de "confirmados".
+     
+
+* ### Confirmar Partido
+El usuario puede puede "confirmar el partido" presionando un botón, que se dibuja cuando la lista de "jugadores confirmados" llega a 10.  Una vez que se confirma el partido, ya no se pueden realizar cambios.
+    
     
 ## User Stories
 
@@ -17,7 +34,7 @@
     
      
 &nbsp;
-## Descripción de las tareas desprendidas de las User Stories
+## Descripción detallada de las tareas desprendidas de las User Stories para PoC
     
 El usuario administrador ingresa a la aplicación (sin login) y se carga en la pantalla la lista de jugadores "disponibles".  Esto se hace en el componente **_PlayerList_** utilizando una función nativa de React _componentWillMount()_, en donde se llama a **_PlayerService.js_**, que invoca con un GET, al endpoint **_/getAllPlayers_** . El _Request_ es recibido por el _Route_ o _Controller_ **_playerRoute.js_**, que utiliza un método llamado **_getAll()_** (del servicio interno **_PlayerService.js_**) que trae los jugadores de la Collection **_Player.js_**, haciendo un _find({})_ para traerlos a todos y retornándolos en un _Response_ dentro de _data_, junto con un _status_ y un _code_.  La base de datos es MongoDB y para la conexión se utiliza Mongoose como ODM.
 La lista de jugadores disponibles que se dibuja en pantalla es representada mediante un componente **_Card.js_** que contiene el nombre y el apodo del jugador y un botón para pasar a la lista de "confirmados".  Cuando un jugador se encuentra en la lista de confirmados, el botón sirve para salir de dicha lista y volver a la de disponibles.  
