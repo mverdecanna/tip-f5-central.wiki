@@ -9,12 +9,7 @@
 
 
 * ### Registración
-Se agregó la funcionalidad para que el usuario se pueda registrar a la aplicación.  Si tenía invitaciones previas para participar en grupos, van a ser incorporadas a su perfil de jugador.
-
-
-
-* ### Login:
-Se incorporo el botón para registrase, el mismo redirecciona a la pantalla de Registración.
+Se agregó la funcionalidad para que el usuario se pueda registrar a la aplicación, cargando sus datos.  Una vez registrado, si tenía invitaciones previas para participar en grupos, van a ser incorporadas a su perfil de jugador, y va a poder ingresar en dichos grupos.
 
 
 
