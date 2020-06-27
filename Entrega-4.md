@@ -7,33 +7,23 @@
 ## Casos de Uso
 
 
+
+* ### Registración
+Se agregó la funcionalidad para que el usuario se pueda registrar a la aplicación.  Si tenía invitaciones previas para participar en grupos, van a ser incorporadas a su perfil de jugador.
+
+
+
 * ### Login:
-Se agregó el campo "grupo", para que al ingresar (si corresponden las credenciales con el grupo), visualice todo lo correspondiente al contexto del grupo ingresado.
+Se incorporo el botón para registrase, el mismo redirecciona a la pantalla de Registración.
 
 
-* ### Pantalla Principal:
-Se agregó el guardado de la sesión en una cookie, si el usuario refresca la página, no deberá volver a loguearse.
-Además, el icono de menú (de arriba a la izquierda) se despliega al hacerle click y tiene links para navegar.
 
+* ### Grupo:
+En esta pantalla postlogin, ahora se puede optar por ingresar un grupo al que pertenezca el usuario logueado y entrar a la aplicación, o bien crear un nuevo grupo.  En la pantalla de creación se podrá elegir un identificador, el día que se va a jugar, e invitar amigos cargando sus emails.
 
-* ### Suspender partido
-Al presionar el botón de suspender partido, todos los jugadores que estaban anotados hasta ese momento, van a recibir un mail con el aviso de dicha suspensión.
-
-* ### Confirmar partido
-Al presionar el botón de confirmar partido, todos los jugadores anotados van a recibir un mail con el aviso de dicha confirmación y la lista de jugadores anotados.
-
-
-* ### Logout
-Se agregó la funcionalidad al botón del usuario (arriba a la derecha) para realizar el logout.  Esto elimina la sesión en el backend y redirige a la página de login.
-
-
-* ### Pantalla Historial
-Se agregó la pantalla de historial (dentro del menú desplegable de la izquierda).  En la misma, al ingresar nos muestra los datos del último partido.
 
 
 * ### Ver partidos por fecha
-Hay un calendario para elegir una fecha (sólo del pasado y del día de partido), eso nos trae el partido de esa fecha.
+Se agregó que en el calendario para elegir una fecha, no se pueda ir más allá en el tiempo que la fecha de creación del grupo.
 
 
-* ### Cargar datos en los partidos
-Los usuarios solamente pueden ver los datos del partido, mientras que el Admin pueden cargar datos y editarlos.  Se pueden armar los equipos que jugaron, marcar quién gano (o si empataron) y hay un cuadro para escribir.
