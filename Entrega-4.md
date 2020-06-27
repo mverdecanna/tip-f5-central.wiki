@@ -14,7 +14,7 @@ Se agregó la funcionalidad para que el usuario se pueda registrar a la aplicaci
 
 
 * ### Grupo:
-En esta pantalla postlogin, ahora se puede optar por ingresar un grupo al que pertenezca el usuario logueado y entrar a la aplicación, o bien crear un nuevo grupo.  En la pantalla de creación se podrá elegir un identificador, el día que se va a jugar, e invitar amigos cargando sus emails.
+En esta pantalla postlogin, ahora se puede optar por ingresar un grupo al que pertenezca el usuario logueado y entrar a la aplicación, o bien crear un nuevo grupo.  En la pantalla de creación se podrá elegir un identificador, el día que se va a jugar, e invitar amigos cargando sus emails.  El usuario que crea el grupo, tiene el rol de "ADMIN" del mismo.
 
 
 
