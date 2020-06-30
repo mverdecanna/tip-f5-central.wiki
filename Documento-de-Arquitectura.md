@@ -21,7 +21,10 @@ Para los test se utilizó Jest y Enzyme.
 
 
 
-## Diagrama de Arquitectura  (será actualizado)
+## Diagrama de Arquitectura
+
+# Flujo Principal
+
 
 
 ![diagrama](https://github.com/mverdecanna/tip-f5-central/blob/master/documents/F5%20app%20Diagrama%20de%20Arquitectura.jpg)
