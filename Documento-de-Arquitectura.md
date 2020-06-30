@@ -21,9 +21,9 @@ Para los test se utilizó Jest y Enzyme.
 
 
 
-## Diagrama de Arquitectura
+# Diagrama de Arquitectura
 
-# Flujo Principal
+## Flujo Principal
 
 
 
