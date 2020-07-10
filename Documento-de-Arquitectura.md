@@ -1,4 +1,4 @@
-# Arquitectura de F5
+# Arquitectura de F5 app
 
 Se utiliza el stack tecnológico **_MERN_**
 
