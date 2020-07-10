@@ -21,4 +21,4 @@ Ayudar a organizar de manera centralizada y amigable los jugadores que se anotan
 
 
 ### Modelo de Objetos
-[Ver Modelo de Objetos] (https://github.com/mverdecanna/tip-f5-central/wiki/5.--Modelo-de-Objetos)
+[Ver Modelo de Objetos](https://github.com/mverdecanna/tip-f5-central/wiki/5.--Modelo-de-Objetos)
